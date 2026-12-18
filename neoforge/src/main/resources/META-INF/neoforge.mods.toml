@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/MohgWorks/show-me-what-you-got-reborn/issues"
+
+[[mods]]
+modId = "smwyg"
+version = "${version}"
+displayName = "Show Me What You Got Reborn"
+authors = "MohgWorks"
+credits = "apace100, who made the original Show Me What You Got"
+displayURL = "https://github.com/MohgWorks/show-me-what-you-got-reborn"
+iconFile = "assets/smwyg/icon.png"
+description = '''Show off your items in chat: hover an item in your inventory and press Ctrl+T. Continuation of Show Me What You Got by apace100.'''
+
+[[mixins]]
+config = "smwyg.mixins.json"
+
+[[dependencies.smwyg]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.4,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.smwyg]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4,26.5)"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "smwyg",
+  "version": "${version}",
+  "name": "Show Me What You Got Reborn",
+  "description": "Show off your items in chat: hover an item in your inventory and press Ctrl+T. Continuation of Show Me What You Got by apace100.",
+  "authors": ["MohgWorks"],
+  "contributors": ["apace100 (original Show Me What You Got)"],
+  "contact": {
+    "sources": "https://github.com/MohgWorks/show-me-what-you-got-reborn",
+    "issues": "https://github.com/MohgWorks/show-me-what-you-got-reborn/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/smwyg/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.mohgworks.smwyg.fabric.ShowMeWhatYouGotFabric"],
+    "client": ["dev.mohgworks.smwyg.fabric.ShowMeWhatYouGotFabricClient"]
+  },
+  "mixins": ["smwyg.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.4 <26.5",
+    "fabric-api": "*"
+  }
+}
